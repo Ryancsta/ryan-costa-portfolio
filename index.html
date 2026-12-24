@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Costa — Automação de Processos</title>
+  <meta name="description" content="Ryan Costa, Analista de Automação de Processos Pleno. Automações e agentes com n8n, IA, APIs e AWS.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0b0b'/%3E%3Ctext x='15' y='23' font-size='17' font-family='Arial Black,Arial' font-weight='900' fill='%23f3efe8' text-anchor='middle'%3ERC%3C/text%3E%3Crect x='25' y='19' width='4' height='4' fill='%23e5261b'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#inicio" class="nav__logo">RYAN<span>.</span></a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#projetos">Projetos</a>
+    </nav>
+    <a href="#contato" class="nav__cta">Vamos conversar <span>↗</span></a>
+  </header>
+
+  <main>
+
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+     <div class="hero__frame">
+      <div class="hero__top">
+        <p class="hero__kicker">Analista de automação<br><span>n8n · IA · APIs</span></p>
+        <p class="hero__status"><i></i>Aberto a novos projetos</p>
+      </div>
+
+      <p class="hero__word" aria-hidden="true"><span>PORTFÓLIO</span></p>
+
+      <div class="hero__photo">
+        <div class="hero__glow"></div>
+        <img src="assets/ryan.webp" alt="Foto de Ryan Costa" width="864" height="1152">
+        <div class="hero__light" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__left">
+        <p class="hero__hello">Olá, eu sou</p>
+        <h1 class="hero__name">RYAN COSTA<span>.</span></h1>
+        <p class="hero__role">Analista de Automação<br>de Processos · Pleno</p>
+        <p class="hero__text">
+          Crio automações e agentes que trabalham sozinhos. Integro CRM, WhatsApp, APIs e bancos de dados
+          em fluxos no n8n que rodam 24/7, do desenho à produção.
+        </p>
+        <a href="#projetos" class="btn">Ver projetos <span>↓</span></a>
+        <p class="hero__place">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+          Santa Rita do Sapucaí, MG
+        </p>      </div>
+
+      <aside class="hero__right">
+        <div class="hero__motto">
+          <span class="hero__motto-icon">✳</span>
+          <p>Processo manual?<br>Vira fluxo.</p>
+        </div>
+        <!-- EDITAR: números tirados do currículo -->
+        <dl class="stats">
+          <div><dt>4+</dt><dd>Anos trabalhando<br>com tecnologia</dd></div>
+          <div><dt>3</dt><dd>Áreas: suporte,<br>QA e automação</dd></div>
+          <div><dt>14</dt><dd>Ferramentas no<br>dia a dia</dd></div>
+        </dl>
+      </aside>
+
+      <div class="hero__bar">
+        <a href="#trajetoria" class="hero__play"><span>▶</span>Ver como eu automatizo</a>
+        <p class="hero__tools">n8n / Claude / AWS / WhatsApp API / Webhooks / PostgreSQL</p>
+        <p class="hero__year">Portfólio · 2026</p>
+      </div>
+     </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section about" id="sobre">
+      <!-- coluna 1: título + apresentação -->
+      <div class="about__intro">
+        <p class="label">01 / Sobre</p>
+        <h2 class="big">QUEM SOU <span>EU.</span></h2>
+        <p class="lead" data-reveal>
+          Tenho 23 anos, sou de Santa Rita do Sapucaí (MG) e trabalho com tecnologia desde 2022.
+          Comecei no suporte, passei por qualidade de software e hoje sou <strong>Analista de Automação de Processos Pleno</strong>.
+        </p>
+        <p class="about__text" data-reveal>
+          Meu trabalho é olhar para um processo repetitivo e transformar em fluxo. Também desenvolvo
+          sistemas completos com Claude Code na AWS, do frontend ao banco de dados.
+        </p>
+        <ul class="facts" data-reveal>
+          <li class="facts__hl"><span>Cursando</span><div><b>Automação Inteligente: RPA, IA e Hiperautomação</b> · PUC Minas</div></li>
+          <li><span>Formação</span>Análise e Desenvolvimento de Sistemas · Uninter</li>
+          <li><span>Base</span>Santa Rita do Sapucaí, MG</li>
+        </ul>
+      </div>
+
+      <!-- coluna 2: como eu trabalho -->
+      <div class="about__steps" data-reveal>
+        <p class="label">Como eu trabalho</p>
+        <ol class="steps">
+          <li><b>01</b><div><h3>Mapeio o processo</h3><p>Entendo onde está o trabalho manual e o que dá para automatizar.</p></div></li>
+          <li><b>02</b><div><h3>Desenho o fluxo</h3><p>Arquitetura lógica do workflow antes de escrever qualquer nó.</p></div></li>
+          <li><b>03</b><div><h3>Integro os sistemas</h3><p>CRM, WhatsApp, bancos de dados e APIs via REST e webhooks.</p></div></li>
+          <li><b>04</b><div><h3>Coloco IA para decidir</h3><p>Agentes com LLMs que classificam, respondem e tomam decisões.</p></div></li>
+          <li><b>05</b><div><h3>Acompanho em produção</h3><p>Monitoramento, debugging e otimização contínua dos fluxos.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- HABILIDADES (os cursores-agentes vêm "clicar" aqui) -->
+    <section class="section skills" id="habilidades">
+      <div class="row-head">
+        <div>
+          <p class="label">02 / Habilidades</p>
+          <h2 class="big">MINHA <span>STACK.</span></h2>
+        </div>
+        <p class="lead">As ferramentas que uso no dia a dia para transformar processo manual em fluxo automático.</p>
+      </div>
+      <ul class="skills__grid">
+        <li class="skill" data-reveal><b>n8n</b><span>Automação</span></li>
+        <li class="skill" data-reveal><b>Claude &amp; Claude Code</b><span>IA</span></li>
+        <li class="skill" data-reveal><b>Agentes de IA (LLMs)</b><span>IA</span></li>
+        <li class="skill" data-reveal><b>APIs REST</b><span>Integração</span></li>
+        <li class="skill" data-reveal><b>Webhooks</b><span>Integração</span></li>
+        <li class="skill" data-reveal><b>WhatsApp Business API</b><span>Integração</span></li>
+        <li class="skill" data-reveal><b>AWS</b><span>Cloud</span></li>
+        <li class="skill" data-reveal><b>Amazon Connect</b><span>Cloud</span></li>
+        <li class="skill" data-reveal><b>PostgreSQL / MySQL</b><span>Dados</span></li>
+        <li class="skill" data-reveal><b>Python</b><span>Código</span></li>
+        <li class="skill" data-reveal><b>Git</b><span>Código</span></li>
+        <li class="skill" data-reveal><b>Cypress</b><span>Qualidade</span></li>
+        <li class="skill" data-reveal><b>Postman</b><span>Qualidade</span></li>
+        <li class="skill" data-reveal><b>Arquitetura de workflows</b><span>Automação</span></li>
+      </ul>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="section journey" id="trajetoria">
+      <div class="journey__side">
+        <p class="label">03 / Trajetória</p>
+        <h2 class="big">DO SUPORTE À <span>AUTOMAÇÃO.</span></h2>
+        <p class="journey__note">Mais de 4 anos em tecnologia, crescendo de área em área.</p>
+        <div class="study">
+          <p class="study__tag"><i></i>Estudando agora</p>
+          <h3>Automação Inteligente: RPA, IA e Hiperautomação</h3>
+          <p class="study__school">PUC Minas</p>
+        </div>
+      </div>
+      <div class="journey__main">
+      <ol class="timeline">
+        <li data-reveal>
+          <span class="timeline__year">2025<small>— hoje</small></span>
+          <div>
+            <h3>Analista de Automação de Processos · Pleno</h3>
+            <p class="timeline__org">RwTech</p>
+            <p>Workflows no n8n, integrações via API REST e webhooks, agentes de IA (LLMs), WhatsApp Business API,
+               Amazon Connect e sistemas completos com Claude Code na AWS (Lambda, S3, CloudFront, Cognito, Aurora).</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="timeline__year">2024<small>— 2025</small></span>
+          <div>
+            <h3>Tester de Software</h3>
+            <p>Testes manuais e automatizados end-to-end com Cypress, testes de API e qualidade em homologação e produção.</p>
+          </div>
+        </li>
+        <li data-reveal>
+          <span class="timeline__year">2022<small>— 2024</small></span>
+          <div>
+            <h3>Suporte Técnico</h3>
+            <p>Diagnóstico de problemas em sistemas e integrações, com atendimento focado em resolver.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="journey__certs">
+        <p class="label">Cursos e certificações</p>
+        <ul class="certs">
+          <li><b>2025</b>Formação em Automações com n8n e IA · Onebitcode</li>
+          <li><b>2024</b>Fundamentos de AWS · Escola da Nuvem</li>
+          <li><b>2024</b>Testes automatizados com Cypress</li>
+          <li><b>2024</b>Análise e Desenvolvimento de Sistemas · Uninter</li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section projects" id="projetos">
+      <div class="row-head">
+        <div>
+          <p class="label">04 / Projetos</p>
+          <h2 class="big">PROJETOS <span>SELECIONADOS.</span></h2>
+        </div>
+        <p class="lead">Automações, sistemas e sites que estou construindo, do fluxo no n8n ao sistema completo no ar.</p>
+      </div>
+      <article class="feature" data-reveal>
+        <a class="feature__shot" href="https://fluxo-crm-tau.vercel.app" target="_blank" rel="noopener" aria-label="Abrir o Fluxo CRM">
+          <img src="assets/fluxo-crm.webp" alt="Tela inicial do Fluxo CRM: saudação, registro por IA, metas, previsão e funil" width="1440" height="900" loading="lazy">
+          <span class="feature__live"><i></i>No ar</span>
+        </a>
+        <div class="feature__body">
+          <p class="label">Projeto em destaque</p>
+          <h3>Fluxo CRM</h3>
+          <p class="feature__text">CRM de vendas com IA no centro, no estilo do Pipedrive. Você conta o que aconteceu e a IA cria negócios, pessoas e atividades. Funil em quadro, relatórios, automações e equipe com login.</p>
+          <ul class="feature__list">
+            <li>Integra com WhatsApp Business, e-mail, n8n e formulários de site</li>
+            <li>API REST com chaves e webhooks assinados</li>
+            <li>Automações rodando no servidor</li>
+          </ul>
+          <div class="feature__stack"><span>Next.js</span><span>PostgreSQL</span><span>Claude API</span><span>WhatsApp API</span><span>n8n</span><span>Vercel</span></div>
+          <div class="feature__actions">
+            <a class="btn btn--red" href="https://fluxo-crm-tau.vercel.app" target="_blank" rel="noopener">Abrir a demo ↗</a>
+            <a class="btn btn--ghost" href="https://github.com/Ryancsta/fluxo-crm" target="_blank" rel="noopener">Ver o código</a>
+          </div>
+        </div>
+      </article>
+      <div class="projects__grid">
+        <a class="project" href="#" data-reveal>
+          <div class="project__img"><span>01</span><em>Em breve</em></div>
+          <h3>Automação n8n + IA</h3><p>Agente · WhatsApp · CRM</p>
+        </a>
+        <a class="project" href="#" data-reveal>
+          <div class="project__img"><span>02</span><em>Em breve</em></div>
+          <h3>Sistema completo na AWS</h3><p>Claude Code · Lambda · Aurora</p>
+        </a>
+        <a class="project" href="#" data-reveal>
+          <div class="project__img"><span>03</span><em>Em breve</em></div>
+          <h3>Site com 3D</h3><p>Three.js · GSAP</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section contact" id="contato">
+      <div class="contact__main">
+        <p class="label">05 / Contato</p>
+        <h2 class="contact__title">VAMOS<br><span>CONVERSAR?</span></h2>
+        <p class="lead">Tem um processo manual tomando o tempo da sua equipe? Me conta, que a gente desenha o fluxo juntos.</p>
+      </div>
+
+      <aside class="contact__card" data-reveal>
+        <p class="contact__status"><i></i>Aberto a novos projetos</p>
+        <a class="contact__row" href="mailto:pratryckryan@gmail.com"><span>E-mail</span><b>pratryckryan@gmail.com</b><em>↗</em></a>
+        <a class="contact__row" href="https://www.linkedin.com/in/ryanprcosta" target="_blank" rel="noopener"><span>LinkedIn</span><b>/in/ryanprcosta</b><em>↗</em></a>
+        <a class="contact__row" href="CV%20-%20Ryan%20Costa.pdf" download="Curriculo-Ryan-Costa.pdf"><span>Currículo</span><b>Baixar PDF</b><em>↓</em></a>
+        <div class="contact__row"><span>Local</span><b>Santa Rita do Sapucaí, MG · remoto</b></div>
+        <a class="btn contact__btn" href="mailto:pratryckryan@gmail.com">Enviar e-mail <span>↗</span></a>
+      </aside>
+
+      <footer class="footer">
+        <span>© 2026 Ryan Costa</span>
+        <span>Santa Rita do Sapucaí, MG</span>
+      </footer>
+    </section>
+
+  </main>
+</body>
+</html>
